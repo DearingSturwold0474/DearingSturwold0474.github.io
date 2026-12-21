@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#effbf4">
+  <meta name="description" content="Sort colorful eggs and hatch a flock of birds in Ball Bliss, an offline puzzle game with 50 timed levels. Find the technical support email here.">
+  <title>Ball Bliss — Game Support</title>
+  <link rel="icon" type="image/png" href="assets/ball-bliss.png">
+  <link rel="apple-touch-icon" href="assets/ball-bliss.png">
+  <style>
+    :root { color-scheme: light; --ink: #133d33; --accent: #06644d; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font: 1.125rem/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      text-align: center;
+      background: radial-gradient(ellipse at 50% 38%, #fffef3 0%, #f7fcf5 42%, #e3f7ee 100%) fixed;
+    }
+    main {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: max(42px, env(safe-area-inset-top)) max(22px, env(safe-area-inset-right)) calc(136px + env(safe-area-inset-bottom)) max(22px, env(safe-area-inset-left));
+    }
+    article { width: min(100%, 36rem); }
+    .icon {
+      display: block;
+      width: clamp(124px, 19vh, 180px);
+      max-width: 50vw;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 24%;
+      box-shadow: 0 18px 36px -12px #08493954, 0 2px 5px #15352614;
+    }
+    h1 {
+      font: 800 clamp(2.9rem, 8vw, 4.5rem)/1.08 ui-rounded, "Arial Rounded MT Bold", -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -.05em;
+      margin: 26px 0 14px;
+    }
+    p { margin: 0; text-wrap: pretty; }
+    .tagline { color: var(--accent); font-size: clamp(1.14rem, 3.9vw, 1.4rem); font-weight: 650; line-height: 1.35; }
+    .about { color: #39584e; margin: 16px auto 0; max-width: 32rem; }
+    footer {
+      position: fixed;
+      inset: auto 0 0;
+      display: flex;
+      justify-content: center;
+      padding: 10px 16px calc(22px + env(safe-area-inset-bottom));
+      background: linear-gradient(transparent, #eaf9ef 78%);
+      pointer-events: none;
+    }
+    .support {
+      pointer-events: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      max-width: 100%;
+      padding: 16px 25px;
+      border-radius: 28px;
+      background: #104f40;
+      color: white;
+      box-shadow: 0 8px 24px #0d473824;
+      font-size: 1rem;
+      line-height: 1.45;
+      text-decoration: none;
+    }
+    .support:hover { background: #093f34; }
+    .support:focus-visible { outline: 3px solid #ad5a08; outline-offset: 4px; }
+    .label { display: inline-flex; align-items: center; justify-content: center; gap: 9px; font-weight: 600; }
+    .email { color: #ffdf91; overflow-wrap: anywhere; min-width: 0; text-decoration: underline; text-underline-offset: 3px; }
+    @media (max-width: 660px) {
+      body { font-size: 1rem; }
+      .about { max-width: 27rem; }
+      .support { flex-direction: column; gap: 3px; padding: 13px 20px; border-radius: 22px; }
+      .label { font-size: .9375rem; }
+      footer { padding: 12px 12px calc(15px + env(safe-area-inset-bottom)); }
+    }
+    @media (max-height: 580px) {
+      main { padding-top: 26px; }
+      .icon { width: 96px; }
+      h1 { font-size: 2.75rem; margin: 16px 0 10px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <img class="icon" src="assets/ball-bliss.png" width="420" height="420" alt="A red bird hatching from a golden egg">
+      <h1>Ball Bliss</h1>
+      <p class="tagline">Sort the eggs. Hatch the flock.</p>
+      <p class="about">Tap a branch to pick up matching eggs, then find them a new perch. Fill a branch with one color and watch the birds fly free. Each of the 50 puzzles gives you a fresh race against the clock.</p>
+    </article>
+  </main>
+  <footer>
+    <a class="support" href="mailto:DearingSturwold0474@outlook.com">
+      <span class="label">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2.5" y="4.8" width="19" height="14.4" rx="3"/>
+          <path d="m4 7 8 6 8-6"/>
+        </svg>
+        Technical Support Email
+      </span>
+      <span class="email">DearingSturwold0474@outlook.com</span>
+    </a>
+  </footer>
+</body>
+</html>
